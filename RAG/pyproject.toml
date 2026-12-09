@@ -1,0 +1,22 @@
+[project]
+name = "week3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "getsurajmittal", email = "getsurajmittal@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "groq>=1.7.0",
+    "numpy>=2.5.5",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+week3 = "week3:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
